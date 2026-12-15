@@ -1,0 +1,20 @@
+#define Shruthi 7
+#define Harika 12
+void setup()
+{
+pinMode(7,OUTPUT);
+pinMode(12,OUTPUT);
+}
+void loop()
+{
+digitalWrite(Shruthi,HIGH);
+delay(1000);
+digitalWrite(Shruthi,LOW);
+delay(1000);
+digitalWrite(Harika,HIGH);
+delay(1000);
+digitalWrite(Harika,LOW);
+delay(1000);
+}
+
+
